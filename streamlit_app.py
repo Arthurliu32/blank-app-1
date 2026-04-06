@@ -1,6 +1,11 @@
 import streamlit as st
-
-st.title("🎈 My new app")
-st.write(
-    "Let's start building! For help and inspiration, head over to [docs.streamlit.io](https://docs.streamlit.io/)."
-)
+st.title("🎈A simple app ")
+st.write("User input section")
+user_input = st.text_input("Enter your name")
+user_input = st.text_input("Describe your project idea")
+Project = st.selectbox("Choose a project type", ["Email Generator","Translator","Wiki","AI Debate","Game"])
+pressed = st.button('Generate')
+st.write('Generated!')
+bar = st.progress(25)
+press = st.button('Press me')
+st.write(pressed)
